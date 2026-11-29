@@ -19,8 +19,7 @@ export const useSliderProducts = () => {
     }
   }, [status, dispatch]);
 
-  // Filter products for slider (you can customize this)
-  // Get first 10 products, or all products if less than 10
+  // Filter products for slider (you can customize this) // Get first 10 products
   const sliderProducts =
     products.length > 0 ? products.slice(0, Math.min(15, products.length)) : [];
 

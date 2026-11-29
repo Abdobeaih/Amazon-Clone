@@ -6,17 +6,13 @@ const eg = "/footer/eg.png";
 const us = "/footer/united-states.png";
 const amazonLogo = "/footer/Amazon.png";
 import TopLinks from "./topLinks";
-// -------------------
-// Types
-// -------------------
+// // Types //
 interface Country {
   name: string;
   flag: string; // imported images resolve to string (image path)
 }
 
-// -------------------
-// Static Data
-// -------------------
+// // Static Data //
 const countries: Country[] = [
   { name: "Egypt", flag: eg },
   { name: "USA", flag: us },
@@ -24,9 +20,7 @@ const countries: Country[] = [
 
 const languages: string[] = ["English - en", "Arabic - ar"];
 
-// -------------------
-// Footer Component
-// -------------------
+// // Footer Component //
 const Footer: React.FC = () => {
   // States
   const [lang, setLang] = useState<string>("English - en");

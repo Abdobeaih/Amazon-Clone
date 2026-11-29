@@ -1,13 +1,9 @@
 import { createSlice, PayloadAction } from "@reduxjs/toolkit";
 import { User, AuthState, LoginForm, RegisterForm } from "../../types/auth";
 
-// const initialState: AuthState = {
-//   user: JSON.parse(localStorage.getItem("authUser") || "null") as User | null,
+// const initialState: AuthState = { // user
 
-//   isAuthenticated: !!localStorage.getItem("authUser"),
-//   // No initial message
-//   message: undefined,
-// };
+// isAuthenticated: !!localStorage.getItem("authUser")
 
 const getUserFromStorage = (): User | null => {
   if (typeof window !== "undefined") {
@@ -30,8 +26,7 @@ const initialState: AuthState = {
   message: undefined,
 };
 
-// Create the authentication slice using Redux Toolkit
-// This manages all authentication-related state and actions
+// Create the authentication slice using Redux Toolkit // This manages all
 const authSlice = createSlice({
   name: "auth",
   initialState,
@@ -50,8 +45,7 @@ const authSlice = createSlice({
       // Get all registered users from localStorage
       const users: User[] = JSON.parse(localStorage.getItem("users") || "[]");
 
-      // Find user by matching email/mobile and password
-      // emailOrMobile can match either the 'name' field (email) or 'mobile' field
+      // Find user by matching email/mobile and password // emailOrMobile can match either the
       const user = users.find(
         (u) =>
           (u.name === action.payload.emailOrMobile ||
@@ -75,18 +69,12 @@ const authSlice = createSlice({
       }
     },
 
-    /**
-     * Clear message reducer - removes any displayed message
-     * Used to clear success/error messages after timeout
-     */
+    // Clear message reducer - removes any displayed message Used to clear success/error
     clearMessage: (state) => {
       state.message = undefined;
     },
 
-    /**
-     * Logout reducer - clears user session and authentication state
-     * Removes user data from both Redux state and localStorage
-     */
+    // Logout reducer - clears user session and authentication state Removes user data from
     logout: (state) => {
       state.user = null;
       state.isAuthenticated = false;

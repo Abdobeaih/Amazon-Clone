@@ -1,5 +1,4 @@
-// Product catalog bundled at build time (migrated from the dead fakestoreapi.com).
-// Data source: DummyJSON product catalog, images bundled under /public/products.
+// Product catalog bundled at build time (migrated from the dead fakestoreapi.com)
 
 export interface CatalogProduct {
   id: number;

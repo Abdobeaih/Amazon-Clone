@@ -25,18 +25,7 @@ const ReviewItem: React.FC<ReviewItemProps> = ({ review }) => {
       {/* Reviewer Info */}
       <div className="flex items-center mb-2">
         <div className="w-8 h-8 rounded-full bg-gray-300 flex items-center justify-center mr-3 overflow-hidden">
-          {/* <img
-            src={review.avatar}
-            alt={review.reviewer}
-            className="w-full h-full object-cover"
-            onError={(e) => {
-              const target = e.target as HTMLImageElement;
-              target.style.display = "none";
-              if (target.nextSibling instanceof HTMLElement) {
-                target.nextSibling.style.display = "flex";
-              }
-            }}
-          /> */}
+          {/* <img src={review.avatar} alt={review.reviewer} className="w-full h-full object-cover" */}
           <div
             className="w-full h-full bg-gray-400 rounded-full flex items-center justify-center text-white text-sm font-medium"
             style={{ display: "none" }}

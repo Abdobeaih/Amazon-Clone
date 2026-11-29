@@ -16,8 +16,7 @@ interface ProductID {
   id: number;
 }
 
-// Looks the product up in the bundled catalog instead of calling an
-// external API (fakestoreapi.com is dead).
+// Looks the product up in the bundled catalog instead of calling an // external API
 export const ApiData: React.FC<ProductID> = ({ id }) => {
   const productDetails: CatalogProduct | undefined = products.find(
     (product) => product.id === id

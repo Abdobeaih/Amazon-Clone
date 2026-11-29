@@ -23,8 +23,7 @@ const initialState: ProductState = {
   error: null,
 };
 
-// The catalog is bundled with the app (src/Data/products.ts) so the
-// storefront never depends on an external API at runtime.
+// The catalog is bundled with the app
 export const fetchProducts = createAsyncThunk(
   "products/fetchProducts",
   async () => {

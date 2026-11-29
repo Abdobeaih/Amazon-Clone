@@ -26,13 +26,9 @@ const ProfilePage: React.FC = () => {
   // Toggle password visibility in edit mode
   const [showPassword, setShowPassword] = useState<boolean>(false);
 
-  /**
-   * Handle profile update submission
-   * Validates form data and dispatches update action if valid
-   */
+  // Handle profile update submission Validates form data and dispatches update action if
   const handleUpdate = (): void => {
-    // Validate the edited form data
-    // Pass true for isProfileUpdate and current user for context
+    // Validate the edited form data // Pass true for isProfileUpdate and current user for
     const result = validateForm(edit as User, true, user);
 
     // If validation fails, show error message and return

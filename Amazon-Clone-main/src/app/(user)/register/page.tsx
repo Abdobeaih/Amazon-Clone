@@ -44,11 +44,7 @@ const RegisterForm: React.FC = () => {
   // Redux dispatch function for triggering actions
   const dispatch = useAppDispatch();
 
-  /**
-   * Handle form submission
-   * Validates form data and dispatches registration action if valid
-   * @param e - Form submission event
-   */
+  // Handle form submission Validates form data and dispatches registration action if
   const handleSubmit = (e: React.FormEvent<HTMLFormElement>): void => {
     // Prevent default form submission behavior
     e.preventDefault();

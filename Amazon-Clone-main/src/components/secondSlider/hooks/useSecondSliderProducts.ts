@@ -19,8 +19,7 @@ export const useSecondSliderProducts = () => {
     }
   }, [status, dispatch]);
 
-  // Filter products for second slider (you can customize this)
-  // If we have more than 10 products, get 10-20, otherwise get all products
+  // Filter products for second slider (you can customize this) // If we have more than 10
   let secondSliderProducts: Product[] = [];
   if (products.length > 10) {
     secondSliderProducts = products.slice(5, Math.min(20, products.length));
