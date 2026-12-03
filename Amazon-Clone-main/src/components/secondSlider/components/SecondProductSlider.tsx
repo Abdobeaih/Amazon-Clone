@@ -93,7 +93,10 @@ const SecondProductSlider: React.FC<SecondProductSliderProps> = ({
               <img
                 src={product.image}
                 alt={product.title}
-                className="rounded-lg h-[100%] w-[90%]   py-5 transition-transform duration-200 group-hover:scale-105"
+                width={300}
+                height={300}
+                loading="lazy"
+                className="object-contain rounded-lg h-[100%] w-[90%]   py-5 transition-transform duration-200 group-hover:scale-105"
               />
               <div className="absolute bottom-0 left-0 right-0 bg-black bg-opacity-50 text-white p-2 rounded-b-lg opacity-0 group-hover:opacity-100 transition-opacity duration-200">
                 <p className="text-sm font-semibold truncate">

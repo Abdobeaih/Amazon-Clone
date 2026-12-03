@@ -26,6 +26,7 @@ const Serchbar = () => {
       <div className="flex-1 relative max-w-md w-full lg:mx-8 px-2 lg:px-0">
         <div className="flex">
           <select
+            aria-label="Search category"
             value={categore}
             onChange={(e) => {
               setcategore(e.target.value);
@@ -49,7 +50,7 @@ const Serchbar = () => {
             }}
             className="flex-1 px-2 sm:px-4 bg-white py-2 text-gray-900 focus:outline-none focus:ring-2 focus:ring-[#ff9900] focus:ring-opacity-50 text-sm"
           />
-          <button className="bg-[#FBCC02] hover:bg-[#febd69] px-3 sm:px-6 py-2 rounded-r-md transition-colors duration-200">
+          <button aria-label="Search" className="bg-[#FBCC02] hover:bg-[#febd69] px-3 sm:px-6 py-2 rounded-r-md transition-colors duration-200">
             <FaSearch
               className="text-gray-900 text-base sm:text-lg"
               suppressHydrationWarning

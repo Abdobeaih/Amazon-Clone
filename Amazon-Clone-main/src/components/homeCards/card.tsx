@@ -43,6 +43,7 @@ const Card: React.FC<Cardtype> = ({ card }) => {
           className=" text-[15px] py-4 pt-0 md:pt-2 font-medium  block text-[var(--blue-link)]"
         >
           {card.link}
+          <span className="sr-only"> {card.title}{card.title2}</span>
         </Link>
       </div>
     </div>

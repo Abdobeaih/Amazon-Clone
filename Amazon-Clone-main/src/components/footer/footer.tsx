@@ -86,7 +86,7 @@ const Footer: React.FC = () => {
               </span>
               {lang}
             </p>
-            <button>
+            <button aria-label="Choose option">
               <FaChevronDown suppressHydrationWarning />
             </button>
             <div
@@ -112,10 +112,10 @@ const Footer: React.FC = () => {
             className="country relative flex items-center gap-2 border border-gray-600 rounded-lg px-3 py-2 hover:bg-gray-700 transition-colors"
           >
             <div className="flex items-center gap-2">
-              <img src={country.flag} alt="country flag" className="w-6 h-4" />
+              <img src={country.flag} alt="country flag" className="w-6 h-4 object-cover" width={24} height={16} />
               <span>{country.name}</span>
             </div>
-            <button>
+            <button aria-label="Choose option">
               <FaChevronDown suppressHydrationWarning />
             </button>
             <div
@@ -129,7 +129,7 @@ const Footer: React.FC = () => {
                   onClick={() => setCountry(c)}
                   key={c.name}
                 >
-                  <img src={c.flag} alt="country flag" className="w-6 h-4" />
+                  <img src={c.flag} alt="country flag" className="w-6 h-4 object-cover" width={24} height={16} />
                   {c.name}
                 </p>
               ))}
@@ -148,7 +148,7 @@ const Footer: React.FC = () => {
                   href="#"
                   className="flex flex-col font-[500] text-sm hover:underline"
                 >
-                  <h5>AbeBooks</h5>
+                  <div>AbeBooks</div>
                   <span className="text-[#999] hover:underline font-[300]">
                     Books, art & collectibles
                   </span>
@@ -159,7 +159,7 @@ const Footer: React.FC = () => {
                   href="#"
                   className="flex flex-col font-[500] text-sm hover:underline"
                 >
-                  <h5>Amazon Web Services</h5>
+                  <div>Amazon Web Services</div>
                   <span className="text-[#999] hover:underline font-[300]">
                     Scalable Cloud Computing Services
                   </span>
@@ -170,7 +170,7 @@ const Footer: React.FC = () => {
                   href="#"
                   className="flex flex-col font-[500] text-sm hover:underline"
                 >
-                  <h5>Audible</h5>
+                  <div>Audible</div>
                   <span className="text-[#999] hover:underline font-[300]">
                     Download Audio Books
                   </span>
@@ -181,7 +181,7 @@ const Footer: React.FC = () => {
                   href="#"
                   className="flex flex-col font-[500] text-sm hover:underline"
                 >
-                  <h5>IMDb</h5>
+                  <div>IMDb</div>
                   <span className="text-[#999] hover:underline font-[300]">
                     Movies, TV & Celebrities
                   </span>
@@ -194,7 +194,7 @@ const Footer: React.FC = () => {
                   href="#"
                   className="flex flex-col font-[500] text-sm hover:underline"
                 >
-                  <h5>Shop bop</h5>
+                  <div>Shop bop</div>
                   <span className="text-[#999] hover:underline font-[300]">
                     Designer Fashion Brands
                   </span>
@@ -205,7 +205,7 @@ const Footer: React.FC = () => {
                   href="#"
                   className="flex flex-col font-[500] text-sm hover:underline"
                 >
-                  <h5>Amazon Business</h5>
+                  <div>Amazon Business</div>
                   <span className="text-[#999] hover:underline font-[300]">
                     Everything For Your Business
                   </span>
@@ -216,7 +216,7 @@ const Footer: React.FC = () => {
                   href="#"
                   className="flex flex-col font-[500] text-sm hover:underline"
                 >
-                  <h5>Prime Now</h5>
+                  <div>Prime Now</div>
                   <span className="text-[#999] hover:underline font-[300]">
                     2-Hour Delivery on Everyday Items
                   </span>
@@ -227,7 +227,7 @@ const Footer: React.FC = () => {
                   href="#"
                   className="flex flex-col font-[500] text-sm hover:underline"
                 >
-                  <h5>Amazon Prime Music</h5>
+                  <div>Amazon Prime Music</div>
                   <span className="text-[#999] font-[300] hover:underline">
                     100 million sings, ad-free Over 15 million podcast episodes
                   </span>

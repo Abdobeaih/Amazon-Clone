@@ -51,7 +51,7 @@ export default function RootLayout({
             <header suppressHydrationWarning>
               <Header />
             </header>
-            <main suppressHydrationWarning>{children}</main>
+            <main className="min-h-screen" suppressHydrationWarning>{children}</main>
             <footer suppressHydrationWarning>
               <Footer />
             </footer>

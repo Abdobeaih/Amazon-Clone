@@ -110,6 +110,7 @@ const Sidebar: React.FC<SidebarProps> = ({ isOpen, onClose }) => {
           </div>
           <button
             onClick={onClose}
+            aria-label="Close menu"
             className="text-[var(--white)] hover:text-[var(--yellow)] transition-colors"
           >
             <X className="w-6 h-6" />

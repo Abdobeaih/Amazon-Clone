@@ -12,7 +12,7 @@ const Card3 = () => {
           Beauty
         </h3>
       </div>
-      <Link href="/store" className=" h-[90%] mx-auto w-[76%]">
+      <Link href="/store" aria-label="Shop deals" className=" h-[90%] mx-auto w-[76%]">
         <img src="/homecards2/Frame 61.png" alt="" />
       </Link>
     </div>
