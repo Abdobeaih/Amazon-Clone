@@ -17,9 +17,10 @@ interface ProductState {
   error: string | null;
 }
 
+// The catalog is bundled, so it is part of the initial state
 const initialState: ProductState = {
-  products: [],
-  status: "idle",
+  products,
+  status: "succeeded",
   error: null,
 };
 
