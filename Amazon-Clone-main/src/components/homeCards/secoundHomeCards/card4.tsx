@@ -30,7 +30,7 @@ const Card4 = () => {
           kurta & more | 50% off
         </h3>
       </div>
-      <Link href="/store" className=" h-[90%] mx-auto w-[82%]">
+      <Link href="/store" aria-label="Shop kurta and more" className=" h-[90%] mx-auto w-[82%]">
         <img src="/homecards2/Frame 63.png" alt="" />
       </Link>
     </div>

@@ -31,7 +31,7 @@ const Logo = () => {
             </Link>
           </div>
         </div>
-        <Link href="/login" className=" lg:hidden flex gap-1 px-2 text-2xl">
+        <Link href="/login" aria-label="Sign in" className=" lg:hidden flex gap-1 px-2 text-2xl">
           <FaRegUser />
         </Link>
         {/* Cart - Show on mobile beside logo */}
