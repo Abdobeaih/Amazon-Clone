@@ -29,7 +29,7 @@ const saveToLocalStorage = (items: Product[]) => {
 };
 
 const initialState: ListState = {
-  list: loadFromLocalStorage(),
+  list: [] as Product[], // saved list is loaded after mount (hydrateList)
   searchQuery: "",
   sortedBy: "default",
 };
@@ -38,6 +38,10 @@ const listSlice = createSlice({
   name: "list",
   initialState,
   reducers: {
+    hydrateList: (state) => {
+      state.list = loadFromLocalStorage();
+    },
+
     // Add item
     addItem: (state, action: PayloadAction<Product>) => {
       const exists = state.list.some((item) => item.id === action.payload.id);
@@ -97,6 +101,7 @@ export const {
   setSortedBy,
   sortItems,
   resetItems,
+  hydrateList,
 } = listSlice.actions;
 
 export default listSlice.reducer;

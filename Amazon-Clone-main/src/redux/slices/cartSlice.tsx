@@ -34,7 +34,7 @@ const saveToLocalStorage = (items: CartItem[]) => {
 };
 
 const initialState: CartState = {
-  list: loadFromLocalStorage(),
+  list: [] as CartItem[], // saved cart is loaded after mount (hydrateCart)
   searchQuery: "",
   sortedBy: "default",
 };
@@ -43,6 +43,10 @@ const listSlice = createSlice({
   name: "cart",
   initialState,
   reducers: {
+    hydrateCart: (state) => {
+      state.list = loadFromLocalStorage();
+    },
+
     // ✅ Add item (or increase quantity if exists)
     addCartItem: (state, action: PayloadAction<Product>) => {
       const existingItem = state.list.find(
@@ -120,6 +124,7 @@ export const {
   setSortedBy,
   sortItems,
   resetItems,
+  hydrateCart,
 } = listSlice.actions;
 
 export default listSlice.reducer;

@@ -20,6 +20,11 @@ const ProfilePage: React.FC = () => {
   // Toggle between view and edit modes
   const [editMode, setEditMode] = useState<boolean>(false);
 
+  // The saved user loads right after mount; keep the edit form in step with it
+  useEffect(() => {
+    if (!editMode) setEdit(user || {});
+  }, [user, editMode]);
+
   // Redux dispatch function for triggering actions
   const dispatch = useAppDispatch();
 
