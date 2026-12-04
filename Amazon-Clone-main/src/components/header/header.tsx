@@ -1,4 +1,4 @@
-import React from "react";
+import React, { Suspense } from "react";
 import HeaderLink from "./headerLink";
 import HumborgerMenue from "./humborgerMenue";
 import Logo from "./logo";
@@ -20,11 +20,15 @@ const Header = () => {
           </div>
 
           <div>
-            <Serchbar />
+            <Suspense fallback={null}>
+              <Serchbar />
+            </Suspense>
           </div>
 
           <div>
-            <RightSection />
+            <Suspense fallback={null}>
+              <RightSection />
+            </Suspense>
           </div>
         </div>
       </div>
@@ -40,7 +44,9 @@ const Header = () => {
           </div>
           {/* Navigation Links Swiper */}
           <div className="flex-1 w-full overflow-hidden relative">
-            <HeaderLink />
+            <Suspense fallback={null}>
+              <HeaderLink />
+            </Suspense>
           </div>
         </div>
       </div>

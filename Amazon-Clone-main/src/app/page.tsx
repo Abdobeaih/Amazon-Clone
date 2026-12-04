@@ -1,5 +1,6 @@
 import React from "react";
 import MainSlider from "../components/Caruosel/MainSlider";
+import LazyMount from "../components/LazyMount";
 import FirstSlider from "../components/firstSlider/page";
 import SecondSlider from "../components/secondSlider/page";
 import CardsRow from "@/components/homeCards/row";
@@ -17,7 +18,9 @@ const page = () => {
       </section>
 
       <section className="xl:px-[30px] xl:pb-[0px]  xl:pt-[0px]  lg:p-[23px] md:p-[8px] p-2  ">
-        <FirstSlider />
+        <LazyMount minHeight={300}>
+          <FirstSlider />
+        </LazyMount>
       </section>
 
       <section>
@@ -25,7 +28,9 @@ const page = () => {
       </section>
 
       <section className="xl:px-[30px] xl:pb-[33px]  xl:pt-0 lg:p-[23px] md:p-[8px] mb- p-2  ">
-        <SecondSlider />
+        <LazyMount minHeight={300}>
+          <SecondSlider />
+        </LazyMount>
       </section>
     </div>
   );

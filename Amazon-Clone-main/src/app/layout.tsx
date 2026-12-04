@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { Suspense } from "react";
 import { Noto_Serif_Gujarati } from "next/font/google";
 import "./globals.css";
 import "swiper/css";
@@ -51,9 +52,11 @@ export default function RootLayout({
             <header suppressHydrationWarning>
               <Header />
             </header>
-            <main className="min-h-screen" suppressHydrationWarning>{children}</main>
+            <main className="min-h-screen" suppressHydrationWarning><Suspense fallback={null}>{children}</Suspense></main>
             <footer suppressHydrationWarning>
-              <Footer />
+              <Suspense fallback={null}>
+                <Footer />
+              </Suspense>
             </footer>
           </div>
         </Providers>
