@@ -12,11 +12,11 @@ const categories: Category[] = [
   {
     id: 1,
     title: "Kurta & sets",
-    image: "/homecards2/1.png",
+    image: "/homecards2/1.webp",
   },
-  { id: 2, title: "Tops", image: "/homecards2/2.png" },
-  { id: 3, title: "Dresses", image: "/homecards2/3.png" },
-  { id: 4, title: "Sarees", image: "/homecards2/4.png" },
+  { id: 2, title: "Tops", image: "/homecards2/2.webp" },
+  { id: 3, title: "Dresses", image: "/homecards2/3.webp" },
+  { id: 4, title: "Sarees", image: "/homecards2/4.webp" },
 ];
 
 const Card4 = () => {
@@ -31,7 +31,7 @@ const Card4 = () => {
         </h3>
       </div>
       <Link href="/store" aria-label="Shop kurta and more" className=" h-[90%] mx-auto w-[82%]">
-        <img src="/homecards2/Frame 63.png" alt="" />
+        <img src="/homecards2/Frame 63.webp" alt="" />
       </Link>
     </div>
   );

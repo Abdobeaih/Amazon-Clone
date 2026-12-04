@@ -13,7 +13,7 @@ const Card1 = () => {
         </h3>
       </div>
       <Link href="/store" aria-label="Shop games" className=" h-[90%] mx-auto w-[85%]  overflow-hidden">
-        <img src="/homecards2/2222222.jfif" alt="" />
+        <img src="/homecards2/2222222.webp" alt="" loading="lazy" decoding="async" />
       </Link>
     </div>
   );
