@@ -19,10 +19,11 @@ const getUserFromStorage = (): User | null => {
   return null;
 };
 
+// Start empty so the first client render matches the server HTML;
+// the saved session is loaded right after mount (see hydrateAuth + Providers).
 const initialState: AuthState = {
-  user: getUserFromStorage(),
-  isAuthenticated:
-    typeof window !== "undefined" && !!localStorage.getItem("authUser"),
+  user: null,
+  isAuthenticated: false,
   message: undefined,
 };
 
@@ -31,6 +32,12 @@ const authSlice = createSlice({
   name: "auth",
   initialState,
   reducers: {
+    hydrateAuth: (state) => {
+      const stored = getUserFromStorage();
+      state.user = stored;
+      state.isAuthenticated = !!stored;
+    },
+
     register: (state, action: PayloadAction<RegisterForm>) => {
       // Get existing users array from localStorage or initialize empty array
       const users: User[] = JSON.parse(localStorage.getItem("users") || "[]");
@@ -121,6 +128,7 @@ export const {
   updateProfile,
   clearMessage,
   setMessage,
+  hydrateAuth,
 } = authSlice.actions;
 
 // Export the reducer to be used in the store configuration
