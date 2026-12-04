@@ -36,11 +36,10 @@ export default function Slider() {
         <SwiperSlide>
           <div className="relative h-[300px] md:h-[450px] lg:h-[550px] w-full">
             <Image
-              src="/images/ChatGPT Image Sep 4, 2025, 07_40_37 PM.png"
+              src="/images/slide-2.webp"
               alt="Slide 2"
               className="rounded-lg"
               fill
-              priority
               style={{ objectFit: "cover" }}
             />
           </div>
@@ -52,7 +51,6 @@ export default function Slider() {
               alt="Slide 3"
               className="rounded-lg"
               fill
-              priority
               style={{ objectFit: "cover" }}
             />
           </div>
@@ -64,7 +62,6 @@ export default function Slider() {
               alt="Slide 4"
               className="rounded-lg"
               fill
-              priority
               style={{ objectFit: "cover" }}
             />
           </div>
@@ -76,7 +73,6 @@ export default function Slider() {
               alt="Slide 5"
               className="rounded-lg"
               fill
-              priority
               style={{ objectFit: "cover" }}
             />
           </div>
@@ -88,7 +84,6 @@ export default function Slider() {
               alt="Slide 6"
               className="rounded-lg"
               fill
-              priority
               style={{ objectFit: "cover" }}
             />
           </div>
